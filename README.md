@@ -16,6 +16,16 @@ npm run check
 npm run build
 ```
 
+## Deploy
+
+El proyecto queda listo para despliegue en GitHub Pages mediante GitHub Actions.
+
+1. En GitHub ve a `Settings > Pages`.
+2. En `Build and deployment`, selecciona `GitHub Actions`.
+3. Haz push a la rama `main`.
+
+El workflow de despliegue se encuentra en `.github/workflows/deploy-gh-pages.yml`.
+
 ## Estructura
 
 - `src/lib/core`: cliente HTTP, configuracion y adaptadores.
