@@ -11,6 +11,9 @@
 	<div class="eyebrow">SvelteKit · Rick and Morty</div>
 	<h1>Actividad 2 tercer corte</h1>
 	<p>
+		Deisy Katherinne Ramirez
+	</p>
+	<p>
 		Base feature-first/domain-first con contratos claros entre pantalla, dominio y API.
 	</p>
 </section>
